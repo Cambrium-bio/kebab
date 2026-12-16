@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "kebap"
+version = "0.1.0"
+description = "Sets a random, checked picture of a kebap as your desktop background."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+kebap = "kebap.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kebap"]
